@@ -37,7 +37,8 @@ curl -X POST https://nocap.bot/api/submit \
   -d '{
     "sitekey": "sitekey",
     "domain":  "example.com",
-    "proxy":   "http://user:pass@host:port"
+    "proxy":   "http://user:pass@host:port",
+    "rqdata":  "optional, when the site issues one"
   }'
 ```
 
